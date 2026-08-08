@@ -11,5 +11,3 @@ This is a hands on project for a finteck company called Paypal
 - created five raw tables in our database
 - created 3 final tables 
 PS. Scripts to this table creation can be found in the sql folder 
-
-bla bla bla...
